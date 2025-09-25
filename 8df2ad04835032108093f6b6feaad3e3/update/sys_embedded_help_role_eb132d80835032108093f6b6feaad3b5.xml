@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1700764_company.user" name="x_1700764_company.user">ab132d80835032108093f6b6feaad3b2</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 10:29:54</sys_created_on>
+        <sys_id>eb132d80835032108093f6b6feaad3b5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ab132d80835032108093f6b6feaad3b2</sys_name>
+        <sys_package display_value="Company Hosted Events " source="x_1700764_company">8df2ad04835032108093f6b6feaad3e3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Company Hosted Events ">8df2ad04835032108093f6b6feaad3e3</sys_scope>
+        <sys_update_name>sys_embedded_help_role_eb132d80835032108093f6b6feaad3b5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 10:29:54</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
